@@ -1,0 +1,60 @@
+# mississippi-flyway-tracker
+migration
+WATERFOWL FIELD DASHBOARD
+Mississippi Flyway Duck Migration Tracker
+Daily weather, freeze-line, rainfall and river-gauge conditions, centered on Reelfoot Lake, Dyersburg and Tiptonville.
+Refresh all data
+Loading…
+Connecting to public weather and USGS water data…
+North-wind pattern
+—
+Flyway northern checkpoints
+Freeze-line snapshot
+—
+Sampled corridor temperatures
+Cold-push signal
+—
+Weather indicator, not a bird count
+Dyersburg conditions
+—
+Temperature and wind
+North-to-south flyway conditions
+Current temperature and wind at representative points from Minnesota to Louisiana. Blue outline = at or below 32°F.
+Loading…
+Rainfall tracker
+Daily precipitation totals from Open-Meteo weather grids near each location. These are gridded estimates, not physical rain-gauge readings. Use them to compare recent rainfall across the area.
+AREA
+LAST 24 HOURS
+LAST 3 DAYS
+LAST 7 DAYS
+NEXT 3 DAYS FORECAST
+Loading rainfall…
+USGS river gauges near West Tennessee
+Automatically discovers active USGS stream-stage stations in the surrounding region, then displays the latest available reading and recent trend. Gauge availability and reporting intervals vary.
+GAUGE / RIVER
+LATEST STAGE
+CHANGE FROM PRIOR READING
+READING TIME
+USGS
+Discovering nearby gauges…
+Stage is the gauge's water height relative to its local datum; feet at one gauge cannot be directly compared with feet at another. Flood stage is shown only when supplied by USGS metadata.
+Freeze-line estimate
+Loading…
+A simplified snapshot of sampled temperatures, not an official freeze boundary. Consecutive cold nights, ice formation, snow cover and open-water availability matter more than one reading.
+7-day temperature outlook
+LOCATION
+NOW
+TONIGHT LOW
+NEXT 3 LOWS
+WIND
+Loading forecast…
+How to read the hunting signal
+Migration setup
+North or northwest wind plus falling temperatures and a cold front moving south can support a migration push.
+Rain and water
+Recent rainfall can change field access, water depth and shallow-water habitat. River stage alone does not tell you which fields are flooded.
+Freeze pressure
+Several nights below freezing may reduce available shallow water farther north and shift bird use.
+Scout before committing
+Weather and river levels are indicators, not duck counts. Verify WMA boundaries, access, water conditions and current regulations.
+Sources: Open-Meteo forecast API for weather and gridded precipitation; USGS National Water Information System for stream-stage gauges. Data refreshes when this page opens and when you press Refresh; it does not run continuously in the background. For reliable live data, publish this file with GitHub Pages and open the public site in Safari or Chrome rather than the ChatGPT preview. USGS data may be delayed or unavailable at individual stations.
